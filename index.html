@@ -1,0 +1,561 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#080808">
+
+    <meta
+        name="description"
+        content="HAMPTON - Discover the next generation of gaming experiences."
+    >
+
+    <title>Best Games | Gaming Universe</title>
+
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- GSAP Libraries -->
+    <script src="js/gsap.min.js" defer></script>
+    <script src="js/ScrollTrigger.min.js" defer></script>
+
+    <!-- Main JavaScript -->
+    <script src="index.js" defer></script>
+
+</head>
+
+<body>
+
+    <!-- =====================================
+         MAIN HEADER
+    ====================================== -->
+
+    <header class="main-header">
+
+        <nav class="navbar">
+
+            <!-- BRAND -->
+
+            <a class="brand" aria-label="Best Game Of 2026">
+
+                <!-- PlayStation Neon Logo -->
+                <img
+                    src="images/neon-playstation-logo.png"
+                    alt="PlayStation Logo"
+                    class="brand-logo"
+                >
+
+                <!-- Brand Text -->
+                <span class="brand-text">
+                    Best Games
+                </span>
+
+                <span class="brand-dot"></span>
+            </a>
+
+            <!-- Navigation Links -->
+
+            <div class="nav-links">
+
+                <a href="#home" class="nav-link">
+                    HOME
+                </a>
+
+                        <!-- GAMES DROPDOWN -->
+
+                <div class="games-menu">
+
+                    <button
+                        type="button"
+                        class="nav-link games-trigger"
+                        aria-expanded="false"
+                        aria-haspopup="true"
+                    >
+                        GAMES LIST
+
+                        <span class="dropdown-arrow">⌄</span>
+                    </button>
+
+                    <!-- DROPDOWN PANEL -->
+
+                    <div class="games-dropdown">
+
+                        <div class="dropdown-header">
+                            <span class="dropdown-eyebrow">VIDEO GAME COLLECTIONS</span>
+                            <span class="dropdown-title">EXPLORE GAMES</span>
+                        </div>
+
+                        <div class="dropdown-game-list">
+
+                            <a href="#gta-vi" class="dropdown-game">
+                                <span class="game-number">01</span>
+                                <span class="game-name">GTA VI</span>
+                                <span class="game-arrow">↗</span>
+                            </a>
+
+                            <a href="#cod-mw4" class="dropdown-game">
+                                <span class="game-number">02</span>
+                                <span class="game-name">CALL OF DUTY MW4</span>
+                                <span class="game-arrow">↗</span>
+                            </a>
+
+                            <a href="#first-light" class="dropdown-game">
+                                <span class="game-number">03</span>
+                                <span class="game-name">007 FIRST LIGHT</span>
+                                <span class="game-arrow">↗</span>
+                            </a>
+
+                            <a href="#horizon-6" class="dropdown-game">
+                                <span class="game-number">04</span>
+                                <span class="game-name">FORZA HORIZON 6</span>
+                                <span class="game-arrow">↗</span>
+                            </a>
+
+                            <a href="#resident-evil-4" class="dropdown-game">
+                                <span class="game-number">05</span>
+                                <span class="game-name">RESIDENT EVIL 4</span>
+                                <span class="game-arrow">↗</span>
+                            </a>
+
+                            <a href="#god-of-war" class="dropdown-game">
+                                <span class="game-number">06</span>
+                                <span class="game-name">GOD OF WAR 4</span>
+                                <span class="game-arrow">↗</span>
+                            </a>
+
+                            <a href="#payback" class="dropdown-game">
+                                <span class="game-number">07</span>
+                                <span class="game-name">NFS PAYBACK</span>
+                                <span class="game-arrow">↗</span>
+                            </a>
+
+                            <a href="#rivals" class="dropdown-game">
+                                <span class="game-number">08</span>
+                                <span class="game-name">NFS RIVALS</span>
+                                <span class="game-arrow">↗</span>
+                            </a>
+
+                            <a href="#rayman" class="dropdown-game">
+                                <span class="game-number">09</span>
+                                <span class="game-name">RAYMAN LEGENDS</span>
+                                <span class="game-arrow">↗</span>
+                            </a>
+
+                            <a href="#fifa-street" class="dropdown-game">
+                                <span class="game-number">10</span>
+                                <span class="game-name">FIFA STREET</span>
+                                <span class="game-arrow">↗</span>
+                            </a>
+
+                        </div>
+
+                        <div class="dropdown-footer">
+                            <span>SELECT YOUR NEXT ADVENTURE</span>
+                            <span class="footer-glow-dot"></span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <a href="#contact" class="nav-link">
+                    CONTACT
+                </a>
+
+                 <!-- RIGHT: GAMING PLATFORM LOGOS -->
+
+                <div class="nav-platforms">
+
+                    <a href="#playstation" class="nav-platform"
+                    aria-label="PlayStation">
+
+                        <img
+                            src="images/playstation-logo.png"
+                            alt="PlayStation"
+                            class="nav-platform-logo"
+                        >
+
+                    </a>
+
+                    <a href="#xbox" class="nav-platform"
+                    aria-label="Xbox">
+
+                        <img
+                            src="images/xbox-logo.png"
+                            alt="Xbox"
+                            class="nav-platform-logo"
+                        >
+
+                    </a>
+
+                </div>
+
+            </div>
+            
+            <!-- HEADER RIGHT : DYNAMIC GAME ICONS -->
+
+            <div class="nav-right">
+
+                <div class="game-logo-stage" aria-label="Current game">
+
+                    <!-- DEFAULT ICON -->
+
+                    <img
+                        src="images/game-controller-logo.png"
+                        class="game-header-logo is-visible"
+                        data-game-logo="default"
+                        alt="Gaming Collection"
+                    >
+
+                    <!-- GTA VI --
+
+                    <img
+                        src="images/gta6-logo.png"
+                        class="game-header-logo"
+                        data-game-logo="0"
+                        alt="Grand Theft Auto VI"
+                    >
+
+                    <!-- CALL OF DUTY --
+
+                    <img
+                        src="images/cod-mw4-logo.png"
+                        class="game-header-logo"
+                        data-game-logo="1"
+                        alt="Call of Duty"
+                    >
+
+                    <!-- 007 FIRST LIGHT --
+
+                    <img
+                        src="images/007-first-light-logo.png"
+                        class="game-header-logo"
+                        data-game-logo="2"
+                        alt="007 First Light"
+                    >
+
+                    <!-- FORZA HORIZON 6 --
+
+                    <img
+                        src="images/forza-horizon6-logo.png"
+                        class="game-header-logo"
+                        data-game-logo="3"
+                        alt="Forza Horizon 6"
+                    >-->
+
+                </div>
+
+                <!-- LANGUAGE SWITCHER -->
+
+                <button
+                
+                    class="language-switcher"
+                    type="button"
+                    aria-label="Language selector"
+                >
+
+                    <span class="language-option is-active">
+                        EN
+                    </span>
+
+                    <span class="language-divider"></span>
+
+                    <span class="language-option">
+                        FA
+                    </span>
+
+                    <span class="language-indicator"></span>
+
+                </button>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+    <!-- =====================================
+         CINEMATIC HERO
+    ====================================== -->
+
+    <main>
+
+        <section class="scroll-section" id="home">
+
+            <!-- Canvas Container -->
+
+            <div class="canvas-wrap">
+
+                <canvas
+                    id="frame-canvas"
+                    width="1280"
+                    height="720"
+                    aria-label="Cinematic gaming showcase"
+                ></canvas>
+
+
+                <!-- Image Overlay -->
+
+                <div class="cinematic-overlay"></div>
+
+
+                <!-- Main Content -->
+
+                <div class="hero-container">
+
+                    <!-- GAME CONTENT -->
+                    <div class="game-content">
+
+                        <!-- GAME 01 : GTA VI -->
+                        <article class="game-slide is-active" data-game="0" id="gta-vi">
+                            <div class="game-meta">
+                                <span>01 / 10</span>
+                                <span class="meta-line"></span>
+                                <span>OPEN WORLD</span>
+                            </div>
+                            <h1 class="game-title">GTA <span>VI</span></h1>
+                            <p class="game-description">
+                                A new era of crime, freedom and unforgettable adventures awaits.
+                            </p>
+                            <div class="game-details">
+                                <span>ROCKSTAR GAMES</span>
+                                <span class="detail-dot"></span>
+                                <span>ACTION / ADVENTURE</span>
+                            </div>
+                            
+                        </article>
+
+                        <!-- GAME 02 : CALL OF DUTY MODERN WARFARE 4 -->
+                        <article class="game-slide" data-game="1" id="call-of-duty">
+                            <div class="game-meta">
+                                <span>02 / 10</span>
+                                <span class="meta-line"></span>
+                                <span>FIRST PERSON SHOOTER</span>
+                            </div>
+                            <h2 class="game-title">COD <span>MW4</span></h2>
+                            <p class="game-description">
+                                Enter the battlefield. Experience intense combat and tactical warfare.
+                            </p>
+                            <div class="game-details">
+                                <span>ACTIVISION</span>
+                                <span class="detail-dot"></span>
+                                <span>FPS / ACTION</span>
+                            </div>
+                            
+                        </article>
+
+                        <!-- GAME 03 : 007 FIRST LIGHT -->
+                        <article class="game-slide" data-game="2" id="first-light">
+                            <div class="game-meta">
+                                <span>03 / 10</span>
+                                <span class="meta-line"></span>
+                                <span>SPY ACTION</span>
+                            </div>
+                            <h2 class="game-title">007 <span>FIRST LIGHT</span></h2>
+                            <p class="game-description">
+                                Discover the origins of a young James Bond in an original spy adventure.
+                            </p>
+                            <div class="game-details">
+                                <span>IO INTERACTIVE</span>
+                                <span class="detail-dot"></span>
+                                <span>STEALTH / ACTION</span>
+                            </div>
+                            
+                        </article>
+
+                        <!-- GAME 04 : FORZA HORIZON 6 -->
+                        <article class="game-slide" data-game="3" id="horizon">
+                            <div class="game-meta">
+                                <span>04 / 10</span>
+                                <span class="meta-line"></span>
+                                <span>RACING EXPERIENCE</span>
+                            </div>
+                            <h2 class="game-title">FORZA <span>HORIZON6</span></h2>
+                            <p class="game-description">
+                                Feel the freedom of the open road. Discover a new horizon of racing.
+                            </p>
+                            <div class="game-details">
+                                <span>PLAYGROUND GAMES</span>
+                                <span class="detail-dot"></span>
+                                <span>RACING / OPEN WORLD</span>
+                            </div>
+                            
+                        </article>
+
+                        <!-- GAME 05 : RESIDENT EVIL 4 -->
+                        <article class="game-slide" data-game="4" id="resident-evil-4">
+                            <div class="game-meta">
+                                <span>05 / 10</span>
+                                <span class="meta-line"></span>
+                                <span>SURVIVAL HORROR</span>
+                            </div>
+                            <h2 class="game-title">RESIDENT <span>EVIL4</span></h2>
+                            <p class="game-description">
+                                Face terrifying enemies and fight to survive in a world of nightmares.
+                            </p>
+                            <div class="game-details">
+                                <span>CAPCOM</span>
+                                <span class="detail-dot"></span>
+                                <span>HORROR / ACTION</span>
+                            </div>
+                            
+                        </article>
+
+                        <!-- GAME 06 : GOD OF WAR -->
+                        <article class="game-slide" data-game="5" id="god-of-war">
+                            <div class="game-meta">
+                                <span>06 / 10</span>
+                                <span class="meta-line"></span>
+                                <span>MYTHOLOGICAL ACTION</span>
+                            </div>
+                            <h2 class="game-title">GOD OF <span>WAR4</span></h2>
+                            <p class="game-description">
+                                Embark on an unforgettable journey through a world of gods and monsters.
+                            </p>
+                            <div class="game-details">
+                                <span>SANTA MONICA STUDIO</span>
+                                <span class="detail-dot"></span>
+                                <span>ACTION / ADVENTURE</span>
+                            </div>
+                            
+                        </article>
+
+                        <!-- GAME 07 : NEED FOR SPEED PAYBACK -->
+                        <article class="game-slide" data-game="6" id="nfs-payback">
+                            <div class="game-meta">
+                                <span>07 / 10</span>
+                                <span class="meta-line"></span>
+                                <span>STREET RACING</span>
+                            </div>
+                            <h2 class="game-title">NFS <span>PAYBACK</span></h2>
+                            <p class="game-description">
+                                Build your crew, take the risk and own the streets of Fortune Valley.
+                            </p>
+                            <div class="game-details">
+                                <span>GHOST GAMES</span>
+                                <span class="detail-dot"></span>
+                                <span>RACING / ACTION</span>
+                            </div>
+                            
+                        </article>
+
+                        <!-- GAME 08 : NEED FOR SPEED RIVALS -->
+                        <article class="game-slide" data-game="7" id="nfs-rivals">
+                            <div class="game-meta">
+                                <span>08 / 10</span>
+                                <span class="meta-line"></span>
+                                <span>HIGH SPEED RACING</span>
+                            </div>
+                            <h2 class="game-title">NFS <span>RIVALS</span></h2>
+                            <p class="game-description">
+                                Choose your side and enter a high-speed battle between racers and police.
+                            </p>
+                            <div class="game-details">
+                                <span>GHOST GAMES</span>
+                                <span class="detail-dot"></span>
+                                <span>RACING / ACTION</span>
+                            </div>
+                            
+                        </article>
+
+                        <!-- GAME 09 : RAYMAN LEGENDS -->
+                        <article class="game-slide" data-game="8" id="rayman-legends">
+                            <div class="game-meta">
+                                <span>09 / 10</span>
+                                <span class="meta-line"></span>
+                                <span>PLATFORM ADVENTURE</span>
+                            </div>
+                            <h2 class="game-title">RAYMAN <span>LEGENDS</span></h2>
+                            <p class="game-description">
+                                Explore magical worlds filled with adventure, challenges and unforgettable fun.
+                            </p>
+                            <div class="game-details">
+                                <span>UBISOFT</span>
+                                <span class="detail-dot"></span>
+                                <span>PLATFORM / ADVENTURE</span>
+                            </div>
+                    
+                        </article>
+
+                        <!-- GAME 10 : FIFA STREET -->
+                        <article class="game-slide" data-game="9" id="fifa-street">
+                            <div class="game-meta">
+                                <span>10 / 10</span>
+                                <span class="meta-line"></span>
+                                <span>STREET FOOTBALL</span>
+                            </div>
+                            <h2 class="game-title">FIFA <span>STREET</span></h2>
+                            <p class="game-description">
+                                Master the streets with incredible skills, freestyle moves and intense football action.
+                            </p>
+                            <div class="game-details">
+                                <span>EA SPORTS</span>
+                                <span class="detail-dot"></span>
+                                <span>SPORTS / FOOTBALL</span>
+                            </div>
+                            
+                        </article>
+
+                    </div>
+
+
+                    <!-- Bottom Information -->
+
+                    <div class="hero-bottom">
+
+                        <!-- Scroll Guide -->
+
+                        <div class="scroll-guide">
+
+                            <span>SCROLL TO EXPLORE</span>
+
+                            <div class="scroll-guide-line"></div>
+
+                        </div>
+
+
+                        <!-- Frame Counter -->
+
+                        <div class="frame-counter">
+
+                            <span class="current-frame">001</span>
+
+                            <span class="counter-line"></span>
+
+                            <span class="total-frames">876</span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Loading Screen -->
+
+                <div class="loading-screen" id="loading-screen">
+
+                    <span class="loading-logo">BEST GAME</span>
+
+                    <span class="loading-text">
+                        PREPARING YOUR EXPERIENCE
+                    </span>
+
+                    <div class="loading-track">
+                        <div class="loading-progress"></div>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</body>
+
+</html>
