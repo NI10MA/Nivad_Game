@@ -392,26 +392,32 @@ function setActiveGame(index) {
 
 }
 
+
 /* =========================================
    HEADER GAME LOGO SWITCHER
 ========================================= */
 
-/*function updateHeaderLogo(index) {
+function updateHeaderLogo(index) {
 
-    gameLogos.forEach((logo) => {
+    const activeLogo = gameLogos.find(
+        logo => logo.dataset.gameLogo === String(index)
+    );
 
-        const isActive =
-            logo.dataset.gameLogo === String(index);
-
-        logo.classList.toggle(
-            "is-visible",
-            isActive
-        );
-
+    gameLogos.forEach(logo => {
+        logo.classList.remove("is-visible");
     });
 
+    if (activeLogo) {
+        activeLogo.classList.add("is-visible");
+    } else {
+        const defaultLogo = gameLogos.find(
+            logo => logo.dataset.gameLogo === "default"
+        );
+
+        defaultLogo?.classList.add("is-visible");
+    }
+
 }
-*/
 
 /* =========================================
    12. GAME SLIDE ANIMATION
@@ -444,15 +450,6 @@ function animateGameSlides(timeline) {
 
     });
 
-    // Keep the controller visible at the beginning
-    gameLogos.forEach((logo) => {
-
-        logo.classList.toggle(
-            "is-visible",
-            logo.dataset.gameLogo === "default"
-        );
-
-    });
 
     setActiveGame(0);
 
@@ -520,8 +517,6 @@ function animateGameSlides(timeline) {
             () => {
 
                 setActiveGame(i);
-
-                updateHeaderLogo(i);
 
             },
 
@@ -881,6 +876,81 @@ if (gamesMenu && gamesTrigger && gamesDropdown) {
     });
 
 }
+
+/*================ MAIN-PART ========================*/
+
+
+/* =========================================
+   GAMES COLLECTION INTERACTION
+========================================= */
+
+const collectionGames = document.querySelectorAll(
+    ".collection-game"
+);
+
+const gamesCollection = document.querySelector(
+    ".games-collection"
+);
+
+collectionGames.forEach((game, index) => {
+
+    // MOUSE HOVER
+
+    game.addEventListener("mouseenter", () => {
+
+        collectionGames.forEach((item) => {
+            item.classList.remove("is-active");
+        });
+
+        game.classList.add("is-active");
+
+        // Change header logo
+        updateHeaderLogo(index);
+
+    });
+
+
+    // KEYBOARD FOCUS
+
+    game.addEventListener("focus", () => {
+
+        collectionGames.forEach((item) => {
+            item.classList.remove("is-active");
+        });
+
+        game.classList.add("is-active");
+
+        // Change header logo
+        updateHeaderLogo(index);
+
+    });
+
+
+    // REMOVE ACTIVE CLASS
+
+    game.addEventListener("mouseleave", () => {
+
+        game.classList.remove("is-active");
+
+    });
+
+    game.addEventListener("blur", () => {
+
+        game.classList.remove("is-active");
+
+    });
+
+});
+
+
+// RETURN TO DEFAULT WHEN LEAVING THE COLLECTION
+
+gamesCollection?.addEventListener("mouseleave", () => {
+
+    updateHeaderLogo("default");
+
+});
+
 
 
 

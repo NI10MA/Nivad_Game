@@ -18,9 +18,12 @@
     <!-- Main Stylesheet -->
     <link rel="stylesheet" href="style.css">
 
+    <link rel="stylesheet" href="css/game-experience.css">
+
     <!-- GSAP Libraries -->
     <script src="js/gsap.min.js" defer></script>
     <script src="js/ScrollTrigger.min.js" defer></script>
+    <script src="js/game-experience.js" defer></script>
 
     <!-- Main JavaScript -->
     <script src="index.js" defer></script>
@@ -90,61 +93,61 @@
 
                         <div class="dropdown-game-list">
 
-                            <a href="#gta-vi" class="dropdown-game">
+                            <a href="#cover-gta-vi" class="dropdown-game">
                                 <span class="game-number">01</span>
                                 <span class="game-name">GTA VI</span>
                                 <span class="game-arrow">↗</span>
                             </a>
 
-                            <a href="#cod-mw4" class="dropdown-game">
+                            <a href="#cover-cod-mw4" class="dropdown-game">
                                 <span class="game-number">02</span>
                                 <span class="game-name">CALL OF DUTY MW4</span>
                                 <span class="game-arrow">↗</span>
                             </a>
 
-                            <a href="#first-light" class="dropdown-game">
+                            <a href="#cover-007-first-light" class="dropdown-game">
                                 <span class="game-number">03</span>
                                 <span class="game-name">007 FIRST LIGHT</span>
                                 <span class="game-arrow">↗</span>
                             </a>
 
-                            <a href="#horizon-6" class="dropdown-game">
+                            <a href="#cover-forza-horizon6" class="dropdown-game">
                                 <span class="game-number">04</span>
                                 <span class="game-name">FORZA HORIZON 6</span>
                                 <span class="game-arrow">↗</span>
                             </a>
 
-                            <a href="#resident-evil-4" class="dropdown-game">
+                            <a href="#cover-resident-evil4" class="dropdown-game">
                                 <span class="game-number">05</span>
                                 <span class="game-name">RESIDENT EVIL 4</span>
                                 <span class="game-arrow">↗</span>
                             </a>
 
-                            <a href="#god-of-war" class="dropdown-game">
+                            <a href="#cover-god-of-war4" class="dropdown-game">
                                 <span class="game-number">06</span>
                                 <span class="game-name">GOD OF WAR 4</span>
                                 <span class="game-arrow">↗</span>
                             </a>
 
-                            <a href="#payback" class="dropdown-game">
+                            <a href="#cover-nfs-payback" class="dropdown-game">
                                 <span class="game-number">07</span>
                                 <span class="game-name">NFS PAYBACK</span>
                                 <span class="game-arrow">↗</span>
                             </a>
 
-                            <a href="#rivals" class="dropdown-game">
+                            <a href="#cover-nfs-rivals" class="dropdown-game">
                                 <span class="game-number">08</span>
                                 <span class="game-name">NFS RIVALS</span>
                                 <span class="game-arrow">↗</span>
                             </a>
 
-                            <a href="#rayman" class="dropdown-game">
+                            <a href="#cover-rayman-legends" class="dropdown-game">
                                 <span class="game-number">09</span>
                                 <span class="game-name">RAYMAN LEGENDS</span>
                                 <span class="game-arrow">↗</span>
                             </a>
 
-                            <a href="#fifa-street" class="dropdown-game">
+                            <a href="#cover-fifa-street" class="dropdown-game">
                                 <span class="game-number">10</span>
                                 <span class="game-name">FIFA STREET</span>
                                 <span class="game-arrow">↗</span>
@@ -195,6 +198,7 @@
 
             </div>
             
+            
             <!-- HEADER RIGHT : DYNAMIC GAME ICONS -->
 
             <div class="nav-right">
@@ -202,7 +206,6 @@
                 <div class="game-logo-stage" aria-label="Current game">
 
                     <!-- DEFAULT ICON -->
-
                     <img
                         src="images/game-controller-logo.png"
                         class="game-header-logo is-visible"
@@ -210,26 +213,23 @@
                         alt="Gaming Collection"
                     >
 
-                    <!-- GTA VI --
-
+                    <!-- GTA VI -->
                     <img
-                        src="images/gta6-logo.png"
+                        src="images/gta-vi-logo.png"
                         class="game-header-logo"
                         data-game-logo="0"
                         alt="Grand Theft Auto VI"
                     >
 
-                    <!-- CALL OF DUTY --
-
+                    <!-- CALL OF DUTY MW4 -->
                     <img
                         src="images/cod-mw4-logo.png"
                         class="game-header-logo"
                         data-game-logo="1"
-                        alt="Call of Duty"
+                        alt="Call of Duty MW4"
                     >
 
-                    <!-- 007 FIRST LIGHT --
-
+                    <!-- 007 FIRST LIGHT -->
                     <img
                         src="images/007-first-light-logo.png"
                         class="game-header-logo"
@@ -237,20 +237,70 @@
                         alt="007 First Light"
                     >
 
-                    <!-- FORZA HORIZON 6 --
-
+                    <!-- FORZA HORIZON 6 -->
                     <img
                         src="images/forza-horizon6-logo.png"
                         class="game-header-logo"
                         data-game-logo="3"
                         alt="Forza Horizon 6"
-                    >-->
+                    >
+
+                    <!-- RESIDENT EVIL 4 -->
+                    <img
+                        src="images/resident-evil4-logo.png"
+                        class="game-header-logo"
+                        data-game-logo="4"
+                        alt="Resident Evil 4"
+                    >
+
+                    <!-- GOD OF WAR 4 -->
+                    <img
+                        src="images/god-of-war-logo.png"
+                        class="game-header-logo"
+                        data-game-logo="5"
+                        alt="God of War 4"
+                    >
+
+                    <!-- NEED FOR SPEED PAYBACK -->
+                    <img
+                        src="images/nfs-payback-logo.png"
+                        class="game-header-logo"
+                        data-game-logo="6"
+                        alt="Need for Speed Payback"
+                    >
+
+                    <!-- NEED FOR SPEED RIVALS -->
+                    <img
+                        src="images/nfs-rivals-logo.png"
+                        class="game-header-logo"
+                        data-game-logo="7"
+                        alt="Need for Speed Rivals"
+                    >
+
+                    <!-- RAYMAN LEGENDS -->
+                    <img
+                        src="images/rayman-legends-logo.png"
+                        class="game-header-logo"
+                        data-game-logo="8"
+                        alt="Rayman Legends"
+                    >
+
+                    <!-- FIFA STREET -->
+                    <img
+                        src="images/fifa-street-logo.png"
+                        class="game-header-logo"
+                        data-game-logo="9"
+                        alt="FIFA Street"
+                    >
 
                 </div>
 
+            </div>
+
+
                 <!-- LANGUAGE SWITCHER -->
 
-                <button
+                <!--button
                 
                     class="language-switcher"
                     type="button"
@@ -269,7 +319,7 @@
 
                     <span class="language-indicator"></span>
 
-                </button>
+                </button-->
 
             </div>
 
@@ -551,6 +601,381 @@
                 </div>
 
             </div>
+
+        </section>
+
+
+    <!-- =========================================
+        11. GAMES COLLECTION
+    ========================================= -->
+
+        <section class="games-collection" id="games-list">
+
+            <div class="collection-header">
+                <span class="collection-eyebrow">THE ULTIMATE GAMING EXPERIENCE</span>
+                <h2 class="collection-title">GAMES COLLECTION</h2>
+                <p class="collection-description">
+                    Explore the worlds. Discover your next adventure.
+                </p>
+            </div>
+
+            <div class="games-collection-list">
+
+                <!-- 01 - GTA VI -->
+                <article class="collection-game" id="cover-gta-vi" data-game="gta-vi" tabindex="0">
+                    <div class="collection-backdrop">
+                        <img src="images/gta-vi.jpg" alt="" loading="lazy">
+                    </div>
+                    <div class="collection-cover">
+                        <img src="images/gta-vi-cover.jpg" alt="GTA VI Cover" loading="lazy">
+                    </div>
+                </article>
+
+                <!-- 02 - CALL OF DUTY MW4 -->
+                <article class="collection-game" id="cover-cod-mw4" data-game="cod-mw4" tabindex="0">
+                    <div class="collection-backdrop">
+                        <img src="images/cod-mw4.jpg" alt="" loading="lazy">
+                    </div>
+                    <div class="collection-cover">
+                        <img src="images/cod-mw4-cover.jpg" alt="Call of Duty MW4 Cover" loading="lazy">
+                    </div>
+                </article>
+
+                <!-- 03 - 007 FIRST LIGHT -->
+                <article class="collection-game" id="cover-007-first-light" data-game="007-first-light" tabindex="0">
+                    <div class="collection-backdrop">
+                        <img src="images/007-first-light.jpg" alt="" loading="lazy">
+                    </div>
+                    <div class="collection-cover">
+                        <img src="images/007-first-light-cover.jpg" alt="007 First Light Cover" loading="lazy">
+                    </div>
+                </article>
+
+                <!-- 04 - FORZA HORIZON 6 -->
+                <article class="collection-game" id="cover-forza-horizon6" data-game="forza-horizon6" tabindex="0">
+                    <div class="collection-backdrop">
+                        <img src="images/forza-horizon6.jpg" alt="" loading="lazy">
+                    </div>
+                    <div class="collection-cover">
+                        <img src="images/forza-horizon6-cover.jpg" alt="Forza Horizon 6 Cover" loading="lazy">
+                    </div>
+                </article>
+
+                <!-- 05 - RESIDENT EVIL 4 -->
+                <article class="collection-game" id="cover-resident-evil4" data-game="resident-evil4" tabindex="0">
+                    <div class="collection-backdrop">
+                        <img src="images/resident-evil4.jpg" alt="" loading="lazy">
+                    </div>
+                    <div class="collection-cover">
+                        <img src="images/resident-evil4-cover.jpg" alt="Resident Evil 4 Cover" loading="lazy">
+                    </div>
+                </article>
+
+                <!-- 06 - GOD OF WAR 4 -->
+                <article class="collection-game" id="cover-god-of-war4" data-game="god-of-war4" tabindex="0">
+                    <div class="collection-backdrop">
+                        <img src="images/god-of-war4.jpg" alt="" loading="lazy">
+                    </div>
+                    <div class="collection-cover">
+                        <img src="images/god-of-war4-cover.jpg" alt="God of War 4 Cover" loading="lazy">
+                    </div>
+                </article>
+
+                <!-- 07 - NFS PAYBACK -->
+                <article class="collection-game" id="cover-nfs-payback" data-game="nfs-payback" tabindex="0">
+                    <div class="collection-backdrop">
+                        <img src="images/nfs-payback.jpg" alt="" loading="lazy">
+                    </div>
+                    <div class="collection-cover">
+                        <img src="images/nfs-payback-cover.jpg" alt="NFS Payback Cover" loading="lazy">
+                    </div>
+                </article>
+
+                <!-- 08 - NFS RIVALS -->
+                <article class="collection-game" id="cover-nfs-rivals" data-game="nfs-rivals" tabindex="0">
+                    <div class="collection-backdrop">
+                        <img src="images/nfs-rivals.jpg" alt="" loading="lazy">
+                    </div>
+                    <div class="collection-cover">
+                        <img src="images/nfs-rivals-cover.jpg" alt="NFS Rivals Cover" loading="lazy">
+                    </div>
+                </article>
+
+                <!-- 09 - RAYMAN LEGENDS -->
+                <article class="collection-game" id="cover-rayman-legends" data-game="rayman-legends" tabindex="0">
+                    <div class="collection-backdrop">
+                        <img src="images/rayman-legends.jpg" alt="" loading="lazy">
+                    </div>
+                    <div class="collection-cover">
+                        <img src="images/rayman-legends-cover.jpg" alt="Rayman Legends Cover" loading="lazy">
+                    </div>
+                </article>
+
+                <!-- 10 - FIFA STREET -->
+                <article class="collection-game" id="cover-fifa-street" data-game="fifa-street" tabindex="0">
+                    <div class="collection-backdrop">
+                        <img src="images/fifa-street.jpg" alt="" loading="lazy">
+                    </div>
+                    <div class="collection-cover">
+                        <img src="images/fifa-street-cover.jpg" alt="FIFA Street Cover" loading="lazy">
+                    </div>
+                </article>
+
+            </div>
+
+
+            <!-- =========================================
+                GAME EXPERIENCE
+                PREMIUM GAME DETAILS
+            ========================================= -->
+
+            <section class="game-experience" id="game-experience" aria-hidden="true">
+
+                <div class="experience-background"></div>
+                <div class="experience-noise"></div>
+
+                <!-- TOP NAVIGATION -->
+
+                <header class="experience-header">
+
+                    <a href="#games-list" class="experience-brand">
+                        HAMPTON
+                        <span>GAMING UNIVERSE</span>
+                    </a>
+
+                    <div class="experience-header-center">
+                        <span class="experience-status-dot"></span>
+                        GAME PROFILE
+                    </div>
+
+                    <button
+                        class="experience-close"
+                        id="experience-close"
+                        type="button"
+                        aria-label="Close game profile"
+                    >
+                        <span></span>
+                        <span></span>
+                    </button>
+
+                </header>
+
+
+                <!-- MAIN CONTENT -->
+
+                <div class="experience-main">
+
+                    <!-- GAME INTRO -->
+
+                    <div class="experience-intro">
+
+                        <div class="experience-kicker">
+                            <span class="experience-line"></span>
+                            <span id="experience-category">GAME COLLECTION</span>
+                        </div>
+
+                        <div class="experience-title-wrap">
+
+                            <span class="experience-index" id="experience-index">
+                                01
+                            </span>
+
+                            <h1 id="experience-title">
+                                GRAND THEFT AUTO VI
+                            </h1>
+
+                        </div>
+
+                        <p
+                            class="experience-subtitle"
+                            id="experience-subtitle"
+                        ></p>
+
+                        <p
+                            class="experience-description"
+                            id="experience-description"
+                        ></p>
+
+                        <div class="experience-meta" id="experience-meta"></div>
+
+                    </div>
+
+
+                    <!-- GAME VISUAL -->
+
+                    <div class="experience-visual">
+
+                        <div class="visual-orbit visual-orbit-one"></div>
+                        <div class="visual-orbit visual-orbit-two"></div>
+
+                        <div class="visual-center">
+                            <span class="visual-center-label">
+                                HAMPTON
+                            </span>
+
+                            <span class="visual-center-number" id="visual-number">
+                                01
+                            </span>
+                        </div>
+
+                        <div class="visual-bottom-label">
+                            <span>EXCLUSIVE GAME PROFILE</span>
+                            <span id="visual-game-name">GTA VI</span>
+                        </div>
+
+                    </div>
+
+
+                    <!-- GAME DETAILS -->
+
+                    <div class="experience-details">
+
+                        <div class="details-heading">
+                            <span class="details-number">01 /</span>
+                            <h2>GAME OVERVIEW</h2>
+                        </div>
+
+                        <div class="details-grid">
+
+                            <!-- CHARACTERS -->
+
+                            <article class="detail-panel characters-panel">
+
+                                <div class="panel-heading">
+                                    <span class="panel-symbol">✦</span>
+                                    <h3>MAIN CHARACTERS</h3>
+                                </div>
+
+                                <div id="experience-characters"
+                                    class="characters-list">
+                                </div>
+
+                            </article>
+
+
+                            <!-- FEATURES -->
+
+                            <article class="detail-panel features-panel">
+
+                                <div class="panel-heading">
+                                    <span class="panel-symbol">◈</span>
+                                    <h3>GAME FEATURES</h3>
+                                </div>
+
+                                <div id="experience-features"
+                                    class="features-list">
+                                </div>
+
+                            </article>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- PHOTO GALLERY -->
+
+                    <div class="experience-gallery">
+
+                        <div class="gallery-heading">
+
+                            <div>
+                                <span class="gallery-eyebrow">
+                                    VISUAL EXPERIENCE
+                                </span>
+
+                                <h2>GAME GALLERY</h2>
+                            </div>
+
+                            <div class="gallery-counter">
+                                <span id="gallery-current">01</span>
+                                <span class="gallery-counter-divider">/</span>
+                                <span id="gallery-total">07</span>
+                            </div>
+
+                        </div>
+
+
+                        <div class="gallery-stage">
+
+                            <div class="gallery-image-frame">
+
+                                <img
+                                    id="gallery-image"
+                                    src=""
+                                    alt="Game gallery image"
+                                >
+
+                                <div class="gallery-image-overlay"></div>
+
+                                <span class="gallery-image-caption"
+                                    id="gallery-caption">
+                                    HAMPTON COLLECTION
+                                </span>
+
+                            </div>
+
+
+                            <button
+                                class="gallery-arrow gallery-prev"
+                                id="gallery-prev"
+                                type="button"
+                                aria-label="Previous image"
+                            >
+                                &#8592;
+                            </button>
+
+                            <button
+                                class="gallery-arrow gallery-next"
+                                id="gallery-next"
+                                type="button"
+                                aria-label="Next image"
+                            >
+                                &#8594;
+                            </button>
+
+                        </div>
+
+
+                        <!-- THUMBNAILS -->
+
+                        <div class="gallery-bottom">
+
+                            <div
+                                class="gallery-thumbnails"
+                                id="gallery-thumbnails"
+                            ></div>
+
+                            <div class="gallery-progress">
+                                <span id="gallery-progress-bar"></span>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- FOOTER -->
+
+                    <footer class="experience-footer">
+
+                        <div class="footer-game-info">
+                            <span>DEVELOPED BY</span>
+                            <strong id="experience-developer"></strong>
+                        </div>
+
+                        <div class="footer-brand">
+                            HAMPTON
+                            <span>GAMING UNIVERSE</span>
+                        </div>
+
+                        <span class="footer-signature">
+                            END OF PROFILE
+                        </span>
+
+                    </footer>
+
+                </div>
 
         </section>
 
