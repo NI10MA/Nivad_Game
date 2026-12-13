@@ -14,6 +14,33 @@
 const PHOTO_FOLDER = "photoshoot";
 const PHOTO_EXTENSION = "jpg";
 
+
+const MUSIC_FOLDER = "music";
+
+const GAME_MUSIC = {
+
+    "gta-vi": "Justice - Flower in a Hurricane (320).mp3",
+
+    "cod-mw4": "Pressing the Advantage - Official Call of Duty Modern Warfare 4 Soundtrack (Jason Graves).mp3",
+
+    "007-first-light": "007 First Light OST – Night Out.mp3",
+
+    "forza-horizon6": "wolfgang_gartner_-_illmerica_radio_edit_(zvukoff.ru).mp3",
+
+    "resident-evil4": "Resident Evil 4 Remake Official Soundtrack - Save Theme Remake ver.mp3",
+
+    "god-of-war4": "God of War  God of War OST.mp3",
+
+    "nfs-payback": "Need For Speed Payback X Ambassadors - The Devil You Know Soundtrack.mp3",
+
+    "nfs-rivals": "Magnetic (Game Version).mp3",
+
+    "rayman-legends": "Rayman Legends OST - The Tower Of Babel.mp3",
+
+    "fifa-street": "Mustard Pimp - The Amazons -  FIFA Street 2012 Soundtrack.mp3"
+
+};
+
 const GAME_EXPERIENCE_DATA = {
 
 
@@ -625,6 +652,52 @@ let previousFocusedElement = null;
 let touchStartX = 0;
 
 
+
+/* =========================================
+   GAME BACKGROUND MUSIC SYSTEM
+========================================= */
+
+const gameAudio = new Audio();
+
+gameAudio.loop = true;
+
+gameAudio.volume = 0.35;
+
+
+function playGameMusic(gameKey) {
+
+    const musicFile = GAME_MUSIC[gameKey];
+
+    if (!musicFile) return;
+
+    gameAudio.pause();
+
+    gameAudio.currentTime = 0;
+
+    gameAudio.src = `${MUSIC_FOLDER}/${musicFile}`;
+
+    gameAudio.load();
+
+    gameAudio.play().catch((error) => {
+
+        console.warn("Music playback failed:", error);
+
+    });
+
+}
+
+function stopGameMusic() {
+
+    gameAudio.pause();
+
+    gameAudio.currentTime = 0;
+
+    gameAudio.removeAttribute("src");
+
+    gameAudio.load();
+
+}
+
 /* =========================================
    04. HELPERS
 ========================================= */
@@ -928,6 +1001,8 @@ function openGameExperience(gameKey) {
 
     renderGame(gameKey);
 
+    playGameMusic(gameKey);
+
     experience.classList.add("is-open");
 
     experience.setAttribute("aria-hidden", "false");
@@ -954,6 +1029,8 @@ function closeGameExperience() {
     document.body.style.overflow = "";
 
     activeGame = null;
+
+    stopGameMusic();
 
     if (previousFocusedElement?.isConnected) {
 
@@ -1039,6 +1116,25 @@ galleryNext.addEventListener("click", nextGalleryImage);
 
 galleryPrev.addEventListener("click", previousGalleryImage);
 
+
+/* =========================================
+   NAVIGATION INSIDE GAME EXPERIENCE
+========================================= */
+
+document.querySelectorAll(".main-header a[href^='#']").forEach((link) => {
+
+    link.addEventListener("click", (event) => {
+
+        if (!experience.classList.contains("is-open")) return;
+
+        // Close the active game experience.
+        closeGameExperience();
+
+        // Allow the browser to navigate to the selected section.
+
+    });
+
+});
 
 /* =========================================
    16. KEYBOARD CONTROLS
